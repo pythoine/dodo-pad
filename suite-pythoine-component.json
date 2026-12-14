@@ -1,0 +1,25 @@
+{
+  "id": "dodo-pad",
+  "name": "DoDo Pad",
+  "version": "0.3.2",
+  "publisher_id": "brunonlinespace",
+  "portable_command": [
+    "main.py"
+  ],
+  "icon": "dodo_pad/assets/dodo-pad.png",
+  "description": "Live voice-to-pitch, recording and transcription application",
+  "repository": "https://github.com/pythoine/dodo-pad",
+  "desktop_id": "dodo-pad",
+  "appstream_id": "io.github.brunonlinespace.dodopad",
+  "component_kind": "editor",
+  "capabilities": {
+    "routing": true,
+    "open": true,
+    "create": true
+  },
+  "extensions": [
+    ".wav",
+    ".flac"
+  ],
+  "project_license": "GPL-3.0-or-later"
+}
